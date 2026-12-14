@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ala-Too Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hdr">
+    <a href="#" class="logo">Ala-Too <span>Shop</span></a>
+    <input id="q" type="search" aria-label="Search">
+    <button id="burger" class="ic" type="button" aria-label="Menu">☰</button>
+    <nav id="nav">
+      <select id="lang" aria-label="Language">
+        <option value="ru">RU</option>
+        <option value="kg">KG</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="theme" class="ic" type="button" aria-label="Theme">🌓</button>
+      <button id="favBtn" class="ic" type="button">♥ <span id="favN">0</span></button>
+      <button id="cartBtn" class="ic" type="button">🛒 <span id="cartN">0</span></button>
+      <button id="adminBtn" class="ic" type="button" data-i="admin" hidden></button>
+      <button id="authBtn" class="btn" type="button"></button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="bar">
+      <select id="cat" aria-label="Category">
+        <option value="all" data-i="all"></option>
+        <option value="phones" data-i="phones"></option>
+        <option value="laptops" data-i="laptops"></option>
+        <option value="audio" data-i="audio"></option>
+        <option value="home" data-i="home"></option>
+      </select>
+
+      <label>
+        <span data-i="max"></span>: <b id="mxv">150000</b> с
+        <input id="mx" type="range" min="1000" max="150000" step="1000" value="150000">
+      </label>
+
+      <select id="srt" aria-label="Sort">
+        <option value="0" data-i="s0"></option>
+        <option value="1" data-i="s1"></option>
+        <option value="2" data-i="s2"></option>
+        <option value="3" data-i="s3"></option>
+      </select>
+    </div>
+
+    <div id="grid" class="grid" aria-live="polite"></div>
+    <div id="pg" class="pg"></div>
+  </main>
+
+  <dialog id="dlg">
+    <button id="close" class="x" type="button" aria-label="Close">✕</button>
+    <div id="dbody"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
